@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="principal">
+        <article>
+            <h1>Cuestionario</h1>  
+            <div id="heart">
+                <div id="right"></div>
+                <div id="left"></div>
+                <div id="down"></div>
+                <div id="up"></div>
+            </div>          
+        </article>
+        <main>
+            <form action="https://formsubmit.co/silvia.cano@solera.com" method="post">
+                <label for="nombre">
+                    <div class="question">
+                        <p>¿Cuál es tu nombre?</p>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" autocapitalize="words" required>
+                    </div>
+                    
+                </label>
+                <label for="color"> 
+                    <div class="question">
+                        <p>¿Cuál es tu color favorito?</p>
+                        <input type="color" id="color" name="color" required>
+                    </div>
+                </label>
+                <label for="fecha">
+                    <div class="question">
+                        <p>¿Cuál es tu fecha de nacimiento?</p>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                </label>
+                <label for="email">
+                    <div class="question">
+                        <p>¿Cuál es tu correo electrónico?</p>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                </label>
+                <label for="telefono">
+                    <div class="question">
+                        <p>¿Cuál es tu número de teléfono?</p>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="cc-number" required>
+                    </div>
+                </label>
+                <label for="lugar">
+                    <p class="multiple">¿Qué lugar prefieres?</p>
+                    <div class="question">
+                        <label>
+                            <input type="radio" name="lugar" value="playa" required>
+                            Playa
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="bosque">
+                            Bosque
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="montaña">
+                            Montaña
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="selva">
+                            Selva
+                        </label>
+                        <label>
+                            <input type="radio" name="lugar" value="desierto">
+                            Desierto
+                        </label>
+                    </div>
+                </label>
+                <label for="lenguajes">
+                    <p class="multiple">¿Qué lenguajes de programación conoces?</p>
+                    <div class="question">
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="javascript">
+                            JavaScript
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="python">
+                            Python
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="java">
+                            Java
+                        </label>
+                        <label>
+                            <input type="checkbox" name="lenguajes" value="csharp">
+                            C#
+                        </label>
+                    </div>
+                </label>
+                <label for="hora">
+                    <div class="question">
+                        <p>¿Qué hora es?</p>
+                        <input type="time" id="hora" name="hora" required>
+                    </div>
+                </label>
+                <label for="baile">
+                    <div class="question">
+                        <p>¿Qué tanto te gusta bailar?</p>
+                        <input type="range" id="baile" name="baile" min="0" max="10" required>
+                    </div>
+                </label>
+                <div class="boton">
+                    <input type="submit" value="Enviar">
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
